@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineScope | Movie Database</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+    <header>
+        <nav>
+            <h2>CINE<span>SCOPE</span></h2>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#movies">Movies</a>
+                <a href="#about">About</a>
+            </div>
+        </nav>
+    </header>
+
+    
+    <section class="hero" id="home">
+        <h1>Discover Movies.<br>
+            <span>Explore Stories.</span>
+        </h1>
+
+        <p>Find your next favorite movie with CineScope.</p>
+
+        <a href="#movies" class="button">Explore Movies</a>
+    </section>
+
+    
+    <section class="movie-section" id="movies">
+
+        <h2>Discover Movies</h2>
+
+        <div class="search-container">
+            <input type="text" id="searchInput"
+            placeholder="Search for a movie...">
+
+            <select id="genreFilter">
+                <option value="All">All Genres</option>
+                <option value="Action">Action</option>
+                <option value="Sci-Fi">Sci-Fi</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Drama">Drama</option>
+            </select>
+        </div>
+
+        <p id="movieCount"></p>
+
+        <div class="movie-grid" id="movieGrid">
+
+            <div class="movie-card" data-genre="Sci-Fi">
+                <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg">
+                <h3>Interstellar</h3>
+                <p>2014 | Sci-Fi</p>
+                <p class="rating">★ 8.7/10</p>
+            </div>
+
+            <div class="movie-card" data-genre="Action">
+                <img src="https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg">
+                <h3>Avengers: Endgame</h3>
+                <p>2019 | Action</p>
+                <p class="rating">★ 8.4/10</p>
+            </div>
+
+            <div class="movie-card" data-genre="Sci-Fi">
+                <img src="https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg">
+                <h3>Inception</h3>
+                <p>2010 | Sci-Fi</p>
+                <p class="rating">★ 8.8/10</p>
+            </div>
+
+            <div class="movie-card" data-genre="Adventure">
+                <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg">
+                <h3>Dune: Part Two</h3>
+                <p>2024 | Adventure</p>
+                <p class="rating">★ 8.5/10</p>
+            </div>
+
+            <div class="movie-card" data-genre="Action">
+                <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
+                <h3>Spider-Man: No Way Home</h3>
+                <p>2021 | Action</p>
+                <p class="rating">★ 8.2/10</p>
+            </div>
+
+            <div class="movie-card" data-genre="Drama">
+                <img src="https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg">
+                <h3>The Shawshank Redemption</h3>
+                <p>1994 | Drama</p>
+                <p class="rating">★ 9.3/10</p>
+            </div>
+
+            <div class="movie-card" data-genre="Adventure">
+                <img src="https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg">
+                <h3>Avatar: The Way of Water</h3>
+                <p>2022 | Adventure</p>
+                <p class="rating">★ 7.5/10</p>
+            </div>
+
+            <div class="movie-card" data-genre="Action">
+                <img src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg">
+                <h3>The Dark Knight</h3>
+                <p>2008 | Action</p>
+                <p class="rating">★ 9.0/10</p>
+            </div>
+
+        </div>
+
+        <p id="noResults">No movies found.</p>
+
+    </section>
+
+    
+    <section class="about" id="about">
+        <h2>About CineScope</h2>
+
+        <p>
+            CineScope is a movie information website that helps
+            users discover movies and explore their favorite films.
+        </p>
+    </section>
+
+    
+    <footer>
+        <h3>CINE<span>SCOPE</span></h3>
+        <p>Discover. Explore. Rate.</p>
+        <p>© 2026 CineScope. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
